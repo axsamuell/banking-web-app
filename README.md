@@ -37,7 +37,7 @@ Then you can go to http://localhost:8080 and log in with the demo account: "Adeb
 <img width="940" height="612" alt="image" src="https://github.com/user-attachments/assets/476c967b-cc11-4d87-b140-2fb7254b26c4" />
 
 
-## What did I leanr?
+## What did I learn?
 - I learned how to model users, accounts and transactions with nested dictionaries and lists.
 - Using classes and inheritance, with "Mortgage" and "CreditCard" built on a shared "Product" class.
 - Splitting an app into functions and reusing code, for example, the page header.
